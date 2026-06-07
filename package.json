@@ -1,0 +1,34 @@
+{
+  "name": "playwright-api-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:security": "playwright test --grep @security",
+    "test:auth": "playwright test tests/auth/",
+    "test:products": "playwright test tests/products/",
+    "test:users": "playwright test tests/users/",
+    "test:carts": "playwright test tests/carts/",
+    "test:todos": "playwright test tests/todos/",
+    "test:ci": "playwright test",
+    "test:debug": "playwright test --workers=1 --debug",
+    "report": "playwright show-report reports/html",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}

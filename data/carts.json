@@ -1,0 +1,31 @@
+{
+  "knownIds": {
+    "exists": [1],
+    "notExists": [999999]
+  },
+  "knownUserIds": {
+    "exists": [1]
+  },
+  "validCreate": {
+    "userId": 1,
+    "products": [
+      {
+        "id": 1,
+        "quantity": 2
+      },
+      {
+        "id": 5,
+        "quantity": 1
+      }
+    ]
+  },
+  "validUpdate": {
+    "merge": true,
+    "products": [
+      {
+        "id": 1,
+        "quantity": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+name: Playwright API Tests
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 1 * * 1-5'
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Run API tests
+        run: npm run test:ci
+        env:
+          CI: true
+          BASE_URL: https://dummyjson.com
+          AUTH_USERNAME: emilys
+          AUTH_PASSWORD: emilyspass
+
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-api-report
+          path: reports/
+          retention-days: 30

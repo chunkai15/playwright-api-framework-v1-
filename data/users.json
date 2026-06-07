@@ -1,0 +1,15 @@
+{
+  "knownIds": {
+    "exists": [1, 5],
+    "notExists": [999999]
+  },
+  "searchTerms": {
+    "hasResults": ["John"]
+  },
+  "filterExamples": [
+    {
+      "key": "hair.color",
+      "value": "Black"
+    }
+  ]
+}

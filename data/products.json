@@ -1,0 +1,33 @@
+{
+  "knownIds": {
+    "exists": [1, 2, 3],
+    "notExists": [999999]
+  },
+  "searchTerms": {
+    "hasResults": ["phone"],
+    "noResults": ["zzzz-no-product"]
+  },
+  "categories": {
+    "valid": ["smartphones"],
+    "invalid": ["nonexistent-category-xyz"]
+  },
+  "validCreate": {
+    "full": {
+      "title": "Automation Test Product",
+      "description": "Created by Playwright API test",
+      "price": 199,
+      "category": "smartphones"
+    },
+    "minimal": {
+      "title": "Minimal Automation Product"
+    }
+  },
+  "validUpdate": {
+    "title": "Updated Automation Product",
+    "price": 299,
+    "category": "laptops"
+  },
+  "validPatch": {
+    "price": 555
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "knownIds": {
+    "exists": [1],
+    "notExists": [999999]
+  },
+  "validCreate": {
+    "todo": "Learn Playwright API testing",
+    "completed": false,
+    "userId": 1
+  },
+  "validUpdate": {
+    "completed": true
+  }
+}
